@@ -1,13 +1,35 @@
-### 👋 Hi, I'm @sameerfundwani
+Hi, I'm Sameer Fundwani 👋
 
-- 🌱 I'm currently learning **Robotics & Automation Engineering** at Medicaps University, and prepping for **GATE 2027 (Robotics & Automation)**
-- 🔧 I work with embedded systems, microcontrollers, and robotics — from obstacle-avoiding bots to sensor-driven safety systems
-- 🚧 Built **RailGuard** — a railway track safety monitoring system
-- 💞️ Looking to collaborate on robotics/embedded projects — genuinely open to anything interesting
-- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/sameer-kumar-fundwani) · sfundwani8@gmail.com
-- ⚡ Fun fact: I've taught robotics basics to Class 9 government school students, guiding them through building their own obstacle-avoiding robot car from scratch
+Robotics & Automation Engineering Student | Embedded Systems | Robotics Enthusiast
 
-<!---
-sameerfundwani/sameerfundwani is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+🎓 Pursuing B.Tech in Robotics & Automation Engineering at Medi-Caps University, Indore.
+
+📚 Preparing for GATE 2027 with a focus on Robotics & Automation.
+
+🤖 Interested in Robotics, Embedded Systems, Autonomous Systems, and Industrial Automation.
+
+🔧 Exploring microcontrollers, sensors, actuators, motor control, and intelligent robotic systems.
+
+🚀 Projects & Practical Experience
+
+🚧 RailGuard – Developed a low-cost railway track inspection and safety monitoring prototype integrating embedded systems, ESP32-CAM, and computer vision.
+
+🦾 4-DOF Robotic Arm – Designed and developed a four-degree-of-freedom robotic manipulator, exploring robotic mechanisms, joint movements, and motion control.
+
+🚁 Drone Technology – Hands-on experience with drone assembly, Pixhawk flight controllers, sensor calibration, flight modes, and mission planning.
+
+👨‍🏫 Beyond Engineering
+
+I've taught robotics fundamentals to Class 9 students at a government school, guiding them through building their own obstacle-avoiding robot cars from scratch.
+
+🤝 Open to collaborating on robotics, embedded systems, and automation projects.
+
+💡 Always interested in building practical engineering solutions and learning new technologies.
+
+📫 Connect With Me
+
+LinkedIn: Sameer Kumar Fundwani
+
+Email: sfundwani8@gmail.com
+
+"Building, experimenting, and learning — one robot at a time." 🤖
